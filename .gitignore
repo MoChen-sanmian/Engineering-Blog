@@ -1,0 +1,15 @@
+# Windows/macOS metadata
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# Local editor settings
+.obsidian/
+.vscode/
+.idea/
+
+# Private drafts and exported files
+drafts/
+exports/
+*.tmp
+*.bak
